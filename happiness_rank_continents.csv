@@ -1,0 +1,142 @@
+OBJECTID,rank,country,Score
+213,1,Singapore,5.1614
+51,2,Norway,5.1348
+251,3,New Zealand,5.0994
+90,4,Switzerland,5.096
+69,5,Denmark,5.084
+164,6,Australia,5.054
+56,7,Luxembourg,5.0518
+76,8,Ireland,5.0448
+52,9,Sweden,5.0232
+151,10,Canada,4.9826
+177,11,Iceland,4.9746
+238,12,Netherlands,4.9424
+102,13,Qatar,4.933
+53,14,Finland,4.9032
+207,15,Malta,4.7746
+77,16,United Kingdom,4.7594
+48,17,Germany,4.7412
+87,18,Austria,4.7294
+150,19,United States,4.6094
+58,20,Belgium,4.601
+57,21,United Arab Emirates,4.5234
+175,22,Japan,4.398
+10,23,Israel,4.3864
+21,24,France,4.367
+101,25,Slovenia,4.3148
+65,26,Spain,4.298
+112,27,Kuwait,4.2956
+232,28,Bahrain,4.2922
+44,29,Uruguay,4.1666
+107,30,Thailand,4.163
+49,31,Estonia,4.0946
+27,32,Costa Rica,4.072
+103,33,Saudi Arabia,4.0596
+89,34,Italy,4.0196
+154,35,Panama,4.0104
+47,36,Czech Republic,4.0102
+75,37,Poland,4.007
+39,38,Uzbekistan,4
+3,39,Chile,3.9788
+136,40,Portugal,3.9766
+7,41,Cyprus,3.8906
+2,42,Malaysia,3.8884
+74,43,Slovakia,3.8652
+203,44,Mauritius,3.8452
+6,45,Argentina,3.8412
+40,46,Kazakhstan,3.828
+24,47,South Korea,3.8096
+110,48,Dominican Republic,3.7576
+170,49,Sri Lanka,3.7542
+138,50,Turkmenistan,3.7484
+43,51,Brazil,3.7356
+33,52,Belarus,3.707
+135,53,Paraguay,3.7016
+50,54,Latvia,3.669
+31,55,Bhutan,3.6634
+134,56,Colombia,3.6418
+45,57,Mongolia,3.6328
+1,58,Indonesia,3.6268
+152,59,Mexico,3.6148
+42,60,Lithuania,3.6068
+46,61,Russia,3.598
+70,62,Libya,3.5892
+133,63,Ecuador,3.581
+73,64,Hungary,3.5486
+198,65,Jamaica,3.542
+106,66,Bulgaria,3.525
+64,67,Turkey,3.491
+28,68,Nicaragua,3.4792
+72,69,Romania,3.4728
+9,70,China,3.4498
+54,71,Vietnam,3.4494
+114,72,Guatemala,3.4358
+12,73,Lebanon,3.4148
+155,74,Venezuela,3.4014
+139,75,Jordan,3.3848
+5,76,Peru,3.3832
+169,77,Philippines,3.3658
+100,78,Croatia,3.3458
+127,79,Montenegro,3.3364
+62,80,Azerbaijan,3.3302
+94,81,Serbia,3.3278
+123,82,Myanmar,3.3112
+67,83,Kyrgyzstan,3.272
+78,84,Greece,3.2566
+4,85,Bolivia,3.2076
+113,86,El Salvador,3.1876
+104,87,Botswana,3.1742
+91,88,Iran,3.1634
+35,89,South Africa,3.1534
+118,90,Algeria,3.146
+63,91,Kosovo,3.1432
+32,92,Ukraine,3.1432
+128,93,Bosnia and Herzegovina,3.1166
+132,94,Honduras,3.0692
+61,95,Albania,3.064
+143,96,Gabon,2.9912
+55,97,Cambodia,2.98
+88,98,Iraq,2.96
+137,99,Moldova,2.8974
+140,100,Nepal,2.8708
+41,101,Tajikistan,2.8584
+122,102,Rwanda,2.8096
+157,103,Egypt,2.7946
+16,104,Kenya,2.7688
+68,105,Armenia,2.765
+71,106,Tunisia,2.7556
+11,107,Palestinian Territories,2.7552
+59,108,Georgia,2.6886
+26,109,Morocco,2.6484
+8,110,India,2.5912
+79,111,Zambia,2.585
+19,112,Tanzania,2.5584
+124,113,Bangladesh,2.5454
+96,114,Senegal,2.5442
+97,115,Nigeria,2.4818
+129,116,Uganda,2.443
+159,117,Mauritania,2.4338
+147,118,Ghana,2.428
+30,119,Congo (Brazzaville),2.4146
+17,120,Pakistan,2.358
+20,121,Syria,2.294
+13,122,Ethiopia,2.276
+142,123,Cameroon,2.2672
+95,124,Mali,2.2664
+105,125,Zimbabwe,2.209
+93,126,Ivory Coast,2.1858
+145,127,Burkina Faso,2.1768
+158,128,Yemen,2.1282
+109,129,Haiti,1.9386
+144,130,Niger,1.9306
+168,131,Madagascar,1.9064
+80,132,Sierra Leone,1.8662
+29,133,Congo (Kinshasa),1.8614
+81,134,Guinea,1.8598
+82,135,Liberia,1.7948
+111,136,Chad,1.7106
+18,137,Malawi,1.7102
+98,138,Benin,1.6692
+146,139,Togo,1.5174
+126,140,Afghanistan,1.465
+121,141,Burundi,1.1388
